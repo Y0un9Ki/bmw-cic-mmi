@@ -37,8 +37,8 @@ the CIC; the other plugin stays. Logs not yet on the stick are saved to `UNINSTA
   knob (left -, right +) from 0 to 30 s in steps of 5, and press again to confirm. Writes
   `/mnt/hbdebug/cpl/offdelay.txt` and `CPLSET/offdelay.txt` on the stick, whose copy CarPlay's install puts on the CIC.
   Without the file it is 5 s; 0 disconnects at once.
-- **ASN nav prompts: ON / OFF** (shown when CarPlay is installed or on the stick, on Asian CICs with `/usr/bin/apnnav`
-  or whenever `apnnav.on` is already present) — toggles `/mnt/hbdebug/cpl/apnnav.on` and mirrors it in
+- **ASN nav prompts: ON / OFF** (shown whenever CarPlay is installed or carried on the stick) — toggles
+  `/mnt/hbdebug/cpl/apnnav.on` and mirrors it in
   `CPLSET/apnnav.on` on the stick. Off by default; enables the experimental in-RAM `apnnav` patch for CarPlay
   navigation prompts on connection `0x58` (see CarPlay's README).
 - **Clear paired phones** (shown when CarPlay is installed) — asks once more (**Back** / **Clear**), then removes

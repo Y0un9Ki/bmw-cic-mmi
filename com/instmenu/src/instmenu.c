@@ -1099,10 +1099,8 @@ static void config_menu_build(const im_cic_env *env, int stick_cpl, item *cfg, i
         snprintf(g_off_label, sizeof g_off_label, T_OFF_DELAY_ROW, info.off_delay);
         cfg[n].label = g_off_label;
         cfg[n++].code = "offdelay";
-        if (info.has_apnnav || info.apnnav_on) {
-            cfg[n].label = info.apnnav_on ? T_APNNAV_ON : T_APNNAV_OFF;
-            cfg[n++].code = "apnnav";
-        }
+        cfg[n].label = info.apnnav_on ? T_APNNAV_ON : T_APNNAV_OFF;
+        cfg[n++].code = "apnnav";
     }
     if (info.on_cic) { cfg[n].label = T_CLEAR_PAIRING; cfg[n++].code = "askpair"; }
     cfg[n].label = T_EXTRACT_FS0; cfg[n++].code = "fs0";
